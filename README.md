@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E17,50:FF6B35,100:00B4D8&height=200&section=header&text=VINJAMURI%20GOUTHAM&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Embedded%20Systems%20%26%20Firmware%20Engineer&descAlignY=55&descSize=18" width="100%" />
+# ⚡ VINJAMURI GOUTHAM
+
+### Embedded Systems & Firmware Engineer
 
 <a href="https://github.com/Goutham-Vinjamuri">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=FF6B35&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=%3E+booting+firmware...+OK;%3E+PID+loop+locked+%7C+ISR+armed;%3E+3rd+Year+B.Tech+ECE+%E2%80%94+Control+Systems+%26+Robotics" alt="Typing SVG" />
@@ -39,53 +41,31 @@ I'm a 3rd Year B.Tech ECE student focused on **embedded firmware and control sys
 
 ## `0x02 // SKILL_REGISTERS`
 
-> Live register dump — proficiency mapped as signal strength.
-
-<table>
-<tr><td width="50%" valign="top">
+> Core competencies, grouped by domain.
 
 **Firmware & Languages**
 
-![Embedded C](https://progress-bar.dev/92/?title=Embedded+C&width=220&color=FF6B35)
-![C++](https://progress-bar.dev/85/?title=C%2B%2B&width=220&color=FF6B35)
-![Arduino C++](https://progress-bar.dev/90/?title=Arduino+C%2B%2B&width=220&color=FF6B35)
+![Embedded C](https://img.shields.io/badge/Embedded_C-0A0E17?style=for-the-badge&logo=c&logoColor=FF6B35)
+![C++](https://img.shields.io/badge/C++-0A0E17?style=for-the-badge&logo=cplusplus&logoColor=FF6B35)
+![Arduino C++](https://img.shields.io/badge/Arduino_C++-0A0E17?style=for-the-badge&logo=arduino&logoColor=FF6B35)
 
 **Control & Signal**
 
-![PID Control](https://progress-bar.dev/88/?title=PID+Control&width=220&color=00B4D8)
-![Sensor Fusion](https://progress-bar.dev/80/?title=Sensor+Fusion&width=220&color=00B4D8)
-![MATLAB/Simulink](https://progress-bar.dev/78/?title=MATLAB%2FSimulink&width=220&color=00B4D8)
-
-</td><td width="50%" valign="top">
+![PID Control](https://img.shields.io/badge/PID_Control-0A0E17?style=for-the-badge&logo=OpenAI&logoColor=00B4D8)
+![Sensor Fusion](https://img.shields.io/badge/Sensor_Fusion-0A0E17?style=for-the-badge&logo=OpenAI&logoColor=00B4D8)
+![MATLAB/Simulink](https://img.shields.io/badge/MATLAB_%2F_Simulink-0A0E17?style=for-the-badge&logo=mathworks&logoColor=00B4D8)
 
 **Protocols & Hardware**
 
-![UART](https://progress-bar.dev/90/?title=UART+Serial&width=220&color=FF6B35)
-![I2C](https://progress-bar.dev/85/?title=I2C+Bus&width=220&color=FF6B35)
-![PWM / ADC](https://progress-bar.dev/82/?title=PWM+%2F+ADC&width=220&color=FF6B35)
+![UART](https://img.shields.io/badge/UART_Serial-0A0E17?style=for-the-badge&logo=raspberrypi&logoColor=FF6B35)
+![I2C](https://img.shields.io/badge/I2C_Bus-0A0E17?style=for-the-badge&logo=apachespark&logoColor=FF6B35)
+![PWM/ADC](https://img.shields.io/badge/PWM_%2F_ADC-0A0E17?style=for-the-badge&logo=lightning&logoColor=FF6B35)
 
 **Platform & Tooling**
 
-![ESP32](https://progress-bar.dev/88/?title=ESP32+Dual-Core&width=220&color=00B4D8)
-![Linux CLI](https://progress-bar.dev/75/?title=Linux+%2F+Git&width=220&color=00B4D8)
-![Hardware Debugging](https://progress-bar.dev/80/?title=Register-Level+Debug&width=220&color=00B4D8)
-
-</td></tr>
-</table>
-
-<div align="center">
-
-![Embedded C](https://img.shields.io/badge/Embedded_C-0A0E17?style=for-the-badge&logo=c&logoColor=FF6B35)
-![C++](https://img.shields.io/badge/C++-0A0E17?style=for-the-badge&logo=cplusplus&logoColor=00B4D8)
-![Arduino](https://img.shields.io/badge/Arduino-0A0E17?style=for-the-badge&logo=arduino&logoColor=FF6B35)
-![ESP32](https://img.shields.io/badge/ESP32-0A0E17?style=for-the-badge&logo=espressif&logoColor=00B4D8)
-![UART](https://img.shields.io/badge/UART_Serial-0A0E17?style=for-the-badge&logo=raspberrypi&logoColor=FF6B35)
-![I2C](https://img.shields.io/badge/I2C_Bus-0A0E17?style=for-the-badge&logo=apachespark&logoColor=00B4D8)
-![Linux](https://img.shields.io/badge/Linux-0A0E17?style=for-the-badge&logo=linux&logoColor=FF6B35)
-![MATLAB](https://img.shields.io/badge/MATLAB_%2F_Simulink-0A0E17?style=for-the-badge&logo=mathworks&logoColor=00B4D8)
-![Git](https://img.shields.io/badge/Git_%26_GitHub-0A0E17?style=for-the-badge&logo=git&logoColor=FF6B35)
-
-</div>
+![ESP32](https://img.shields.io/badge/ESP32_Dual--Core-0A0E17?style=for-the-badge&logo=espressif&logoColor=00B4D8)
+![Linux](https://img.shields.io/badge/Linux_CLI-0A0E17?style=for-the-badge&logo=linux&logoColor=00B4D8)
+![Git](https://img.shields.io/badge/Git_%26_GitHub-0A0E17?style=for-the-badge&logo=git&logoColor=00B4D8)
 
 ### Technical Capability Matrix
 
@@ -210,6 +190,10 @@ Compact, low-latency wearable safety device for instant SOS alerts + live GPS co
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:FF6B35,100:0A0E17&height=95&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00B4D8,50:FF6B35,100:00B4D8&height=3&section=footer" width="100%" />
+
+<br/>
+
+**Thanks for stopping by — always down to talk embedded systems.**
 
 </div>
