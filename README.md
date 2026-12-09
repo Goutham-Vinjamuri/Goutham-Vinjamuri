@@ -1,109 +1,113 @@
 <div align="center">
 
-  <!-- Embedded Hardware & Copper-Trace Typing Header -->
-  <a href="https://github.com/Goutham-Vinjamuri">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=130&lines=Hi%2C+I'm+Vinjamuri+Goutham+%F0%9F%94%A7;Embedded+Systems+%26+Firmware+Engineer;3rd+Year+B.Tech+ECE+%7C+Control+Systems+%26+Robotics" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E17,50:FF6B35,100:00B4D8&height=200&section=header&text=VINJAMURI%20GOUTHAM&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Embedded%20Systems%20%26%20Firmware%20Engineer&descAlignY=55&descSize=18" width="100%" />
+
+<a href="https://github.com/Goutham-Vinjamuri">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=FF6B35&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=%3E+booting+firmware...+OK;%3E+PID+loop+locked+%7C+ISR+armed;%3E+3rd+Year+B.Tech+ECE+%E2%80%94+Control+Systems+%26+Robotics" alt="Typing SVG" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B35,50:00B4D8,100:FF6B35&height=3&section=header" width="100%" />
+
+<br/>
+
+<p>
+  <a href="https://www.linkedin.com/in/goutham-vinjamuri-902787326/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-
-  <!-- Copper & Silicon PCB Trace Divider -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,50:38BDF8,100:F59E0B&height=3&section=header" width="100%" />
-
-  <br/>
-
-  <!-- Interactive Status, LinkedIn & Profile Counter -->
-  <p>
-    <a href="https://www.linkedin.com/in/goutham-vinjamuri-902787326/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/Goutham-Vinjamuri">
-      <img src="https://img.shields.io/badge/Seeking-Embedded_Systems_Internships-F59E0B?style=for-the-badge&logo=espressif&logoColor=0B1120" alt="Seeking Embedded Internships" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=Goutham-Vinjamuri&label=Telemetry%20Pings&color=38BDF8&style=for-the-badge" alt="Profile Views" />
-  </p>
+  <a href="https://github.com/Goutham-Vinjamuri">
+    <img src="https://img.shields.io/badge/STATUS-Open_for_Embedded_Internships-FF6B35?style=for-the-badge&logo=espressif&logoColor=0A0E17" alt="Open for Internships" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Goutham-Vinjamuri&label=TELEMETRY+PINGS&color=00B4D8&style=for-the-badge" alt="Profile Views" />
+</p>
 
 </div>
 
 ---
 
-### `0x01 // SYSTEM_BOOT_LOG`
+## `0x01 // ABOUT_ME`
 
-```c
-/**
- * @file    engineer_profile.c
- * @author  Vinjamuri Goutham
- * @brief   3rd Year B.Tech ECE | Embedded Firmware & Control Systems
- */
+I'm a 3rd Year B.Tech ECE student focused on **embedded firmware and control systems** — I like working close to the hardware: register-level debugging, real-time control loops, and getting sensors and MCUs talking to each other reliably.
 
-#include <stdint.h>
-#include <stdbool.h>
+- 🔧 Building real-time hardware prototypes — from motor control to sensor fusion
+- 🧠 Strong on **closed-loop PID control**, **IMU/sensor data**, and **serial protocols (UART/I2C)**
+- 🐧 Comfortable across the stack — firmware in Embedded C/C++, modeling in MATLAB/Simulink, Linux CLI for toolchains
+- 📡 Currently open for **Embedded Systems internships**
 
-typedef struct {
-    const char *name;
-    const char *branch;
-    uint8_t     year;
-    const char *core_domains[3];
-    bool        available_for_internship;
-} Engineer_t;
-
-int main(void) {
-    const Engineer_t goutham = {
-        .name   = "Vinjamuri Goutham",
-        .branch = "Electronics & Communication Engineering (B.Tech)",
-        .year   = 3,
-        .core_domains = {
-            "Bare-Metal & Arduino Firmware (Embedded C/C++)",
-            "Closed-Loop PID Control & Sensor Fusion",
-            "Serial Protocols (UART / I2C) & Embedded Linux"
-        },
-        .available_for_internship = true
-    };
-
-    while (goutham.available_for_internship) {
-        // Building real-time hardware prototypes & debugging at register level
-    }
-    return 0;
-}
-```
+> I debug at the register level, not just the console.
 
 ---
 
-### `0x02 // EMBEDDED_SKILLS_&_TOOLCHAIN`
+## `0x02 // SKILL_REGISTERS`
 
-#### **1. Core Visual Badges**
-<p>
-  <img src="https://img.shields.io/badge/Embedded_C-0B1120?style=for-the-badge&logo=c&logoColor=F59E0B" alt="Embedded C" />
-  <img src="https://img.shields.io/badge/C++-0B1120?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++" />
-  <img src="https://img.shields.io/badge/Arduino_Programming-0B1120?style=for-the-badge&logo=arduino&logoColor=F59E0B" alt="Arduino Programming" />
-  <img src="https://img.shields.io/badge/ESP32-0B1120?style=for-the-badge&logo=espressif&logoColor=38BDF8" alt="ESP32" />
-  <img src="https://img.shields.io/badge/UART_Serial-0B1120?style=for-the-badge&logo=raspberrypi&logoColor=F59E0B" alt="UART" />
-  <img src="https://img.shields.io/badge/I2C_Bus-0B1120?style=for-the-badge&logo=apachespark&logoColor=38BDF8" alt="I2C" />
-  <img src="https://img.shields.io/badge/Linux-0B1120?style=for-the-badge&logo=linux&logoColor=F59E0B" alt="Linux" />
-  <img src="https://img.shields.io/badge/MATLAB_%2F_Simulink-0B1120?style=for-the-badge&logo=mathworks&logoColor=38BDF8" alt="MATLAB Simulink" />
-  <img src="https://img.shields.io/badge/Git_%26_GitHub-0B1120?style=for-the-badge&logo=git&logoColor=F59E0B" alt="Git" />
-</p>
+> Live register dump — proficiency mapped as signal strength.
 
-#### **2. Technical Capability Matrix**
+<table>
+<tr><td width="50%" valign="top">
+
+**Firmware & Languages**
+
+![Embedded C](https://progress-bar.dev/92/?title=Embedded+C&width=220&color=FF6B35)
+![C++](https://progress-bar.dev/85/?title=C%2B%2B&width=220&color=FF6B35)
+![Arduino C++](https://progress-bar.dev/90/?title=Arduino+C%2B%2B&width=220&color=FF6B35)
+
+**Control & Signal**
+
+![PID Control](https://progress-bar.dev/88/?title=PID+Control&width=220&color=00B4D8)
+![Sensor Fusion](https://progress-bar.dev/80/?title=Sensor+Fusion&width=220&color=00B4D8)
+![MATLAB/Simulink](https://progress-bar.dev/78/?title=MATLAB%2FSimulink&width=220&color=00B4D8)
+
+</td><td width="50%" valign="top">
+
+**Protocols & Hardware**
+
+![UART](https://progress-bar.dev/90/?title=UART+Serial&width=220&color=FF6B35)
+![I2C](https://progress-bar.dev/85/?title=I2C+Bus&width=220&color=FF6B35)
+![PWM / ADC](https://progress-bar.dev/82/?title=PWM+%2F+ADC&width=220&color=FF6B35)
+
+**Platform & Tooling**
+
+![ESP32](https://progress-bar.dev/88/?title=ESP32+Dual-Core&width=220&color=00B4D8)
+![Linux CLI](https://progress-bar.dev/75/?title=Linux+%2F+Git&width=220&color=00B4D8)
+![Hardware Debugging](https://progress-bar.dev/80/?title=Register-Level+Debug&width=220&color=00B4D8)
+
+</td></tr>
+</table>
+
+<div align="center">
+
+![Embedded C](https://img.shields.io/badge/Embedded_C-0A0E17?style=for-the-badge&logo=c&logoColor=FF6B35)
+![C++](https://img.shields.io/badge/C++-0A0E17?style=for-the-badge&logo=cplusplus&logoColor=00B4D8)
+![Arduino](https://img.shields.io/badge/Arduino-0A0E17?style=for-the-badge&logo=arduino&logoColor=FF6B35)
+![ESP32](https://img.shields.io/badge/ESP32-0A0E17?style=for-the-badge&logo=espressif&logoColor=00B4D8)
+![UART](https://img.shields.io/badge/UART_Serial-0A0E17?style=for-the-badge&logo=raspberrypi&logoColor=FF6B35)
+![I2C](https://img.shields.io/badge/I2C_Bus-0A0E17?style=for-the-badge&logo=apachespark&logoColor=00B4D8)
+![Linux](https://img.shields.io/badge/Linux-0A0E17?style=for-the-badge&logo=linux&logoColor=FF6B35)
+![MATLAB](https://img.shields.io/badge/MATLAB_%2F_Simulink-0A0E17?style=for-the-badge&logo=mathworks&logoColor=00B4D8)
+![Git](https://img.shields.io/badge/Git_%26_GitHub-0A0E17?style=for-the-badge&logo=git&logoColor=FF6B35)
+
+</div>
+
+### Technical Capability Matrix
 
 | Domain | Technologies & Tools | Practical Application |
 | :--- | :--- | :--- |
-| **Firmware & Languages** | **Embedded C, C++, Arduino C++** | Memory-aware firmware, Interrupt Service Routines (ISRs), registers, and deterministic control loops |
-| **Microcontrollers & SoCs** | **Arduino (Uno/Nano), ESP32** | Dual-core task execution, hardware PWM generation, ADC sampling, and wireless telemetry |
-| **Communication Protocols** | **UART, I2C** | AT-command serial interfacing (GSM/GPS modules) and high-speed IMU sensor polling |
-| **Simulation & Modeling** | **MATLAB & Simulink** | Control system stability modeling, PID gain tuning, and signal conditioning analysis |
-| **OS & Dev Environment** | **Linux, Git, VS Code** | CLI workflows, cross-compilation toolchains, version control, and hardware debugging |
+| 🔥 **Firmware & Languages** | `Embedded C` `C++` `Arduino C++` | Memory-aware firmware, ISRs, register-level control, deterministic loops |
+| ⚡ **MCUs & SoCs** | `Arduino (Uno/Nano)` `ESP32` | Dual-core task split, hardware PWM, ADC sampling, wireless telemetry |
+| 📡 **Comm Protocols** | `UART` `I2C` | AT-command interfacing (GSM/GPS), high-speed IMU polling |
+| 🧮 **Simulation** | `MATLAB` `Simulink` | Stability modeling, PID gain tuning, signal conditioning |
+| 🐧 **OS & Dev Env** | `Linux` `Git` `VS Code` | CLI workflows, cross-compilation, version control, hardware debug |
 
 ---
 
-### `0x03 // HARDWARE_BUILDS_&_ARCHITECTURES`
+## `0x03 // HARDWARE_BUILDS`
 
-> **Interactive Tip:** Click any project header below to expand its hardware block diagram, bill of materials, and firmware details.
+> Click a project to expand block diagram, BOM, and firmware stack.
 
 <details open>
-  <summary><b>🤖 [PROJECT 01] BalanceX — Two-Wheel Self-Balancing Hospital Robot</b></summary>
-  <br/>
-  <p>
-    An autonomous, closed-loop PID-stabilized two-wheeled robotic platform built for indoor hospital assistance and contactless medicine delivery.
-  </p>
+<summary><b>🤖 [PROJECT 01] BalanceX — Two-Wheel Self-Balancing Hospital Robot</b></summary>
+<br/>
+
+Autonomous, closed-loop PID-stabilized two-wheeled robotic platform for indoor hospital assistance and contactless medicine delivery.
 
 ```text
 +-------------------+    I2C     +-------------------+    PWM     +-------------------+
@@ -119,20 +123,18 @@ int main(void) {
                                  +-------------------+
 ```
 
-  <ul>
-    <li><b>Control Engineering:</b> Real-time PID feedback loop computing tilt angle and angular velocity to maintain upright balance under varying payloads.</li>
-    <li><b>Hardware Stack:</b> ESP32 Microcontroller, MPU6050 IMU, Dual DC Gear Motors, H-Bridge Motor Driver, Ultrasonic Sensor, OLED Display, Aluminium Chassis.</li>
-    <li><b>Core Skills Applied:</b> <code>Embedded C++</code>, <code>I2C Protocol</code>, <code>PID Control</code>, <code>PWM Motor Control</code>, <code>MATLAB/Simulink Modeling</code>.</li>
-    <li><b>Repository:</b> <a href="https://github.com/Goutham-Vinjamuri/BalanceX-Two-Wheel-Self-Balancing-robot">View Source Code & Documentation →</a></li>
-  </ul>
+- **Control Engineering:** Real-time PID feedback loop computing tilt angle + angular velocity, upright balance under varying payloads.
+- **Hardware Stack:** ESP32, MPU6050 IMU, Dual DC Gear Motors, H-Bridge Driver, Ultrasonic Sensor, OLED Display, Aluminium Chassis.
+- **Core Skills:** `Embedded C++` `I2C` `PID Control` `PWM Motor Control` `MATLAB/Simulink`
+- **Repo:** [View Source & Docs →](https://github.com/Goutham-Vinjamuri/BalanceX-Two-Wheel-Self-Balancing-robot)
+
 </details>
 
 <details>
-  <summary><b>🚨 [PROJECT 02] Emergency Alert System for Women</b></summary>
-  <br/>
-  <p>
-    A compact, low-latency wearable safety device engineered to trigger instant SOS alerts and transmit live GPS coordinates during emergencies.
-  </p>
+<summary><b>🚨 [PROJECT 02] Emergency Alert System for Women</b></summary>
+<br/>
+
+Compact, low-latency wearable safety device for instant SOS alerts + live GPS coordinates during emergencies.
 
 ```text
 +-------------------+    ISR     +-------------------+    UART    +-------------------+
@@ -148,39 +150,45 @@ int main(void) {
                                  +-------------------+
 ```
 
-  <ul>
-    <li><b>Embedded Architecture:</b> Hardware-interrupt-driven panic button ensuring immediate response without polling delays.</li>
-    <li><b>Hardware Stack:</b> Arduino Microcontroller, GSM Communication Module, GPS Receiver Module, Tactile Panic Switch, Audio/Visual Indicators.</li>
-    <li><b>Core Skills Applied:</b> <code>Arduino Programming</code>, <code>Embedded C/C++</code>, <code>UART Serial Communication</code>, <code>AT Commands</code>, <code>Hardware Interrupts</code>.</li>
-    <li><b>Repository:</b> <a href="https://github.com/Goutham-Vinjamuri/Alert-System-For-Women">View Source Code & Documentation →</a></li>
-  </ul>
+- **Embedded Architecture:** Hardware-interrupt-driven panic button, zero polling delay.
+- **Hardware Stack:** Arduino, GSM Module, GPS Receiver, Tactile Panic Switch, Audio/Visual Indicators.
+- **Core Skills:** `Arduino Programming` `Embedded C/C++` `UART` `AT Commands` `Hardware Interrupts`
+- **Repo:** [View Source & Docs →](https://github.com/Goutham-Vinjamuri/Alert-System-For-Women)
+
 </details>
 
 ---
 
-### `0x04 // LIVE_GITHUB_TELEMETRY`
+## `0x04 // LIVE_TELEMETRY`
 
 <div align="center">
 
-  <!-- GitHub Stats & Top Languages (Silicon & Copper Theme) -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Goutham-Vinjamuri&show_icons=true&bg_color=0B1120&border_color=F59E0B&title_color=F59E0B&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goutham-Vinjamuri&layout=compact&bg_color=0B1120&border_color=38BDF8&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Goutham-Vinjamuri&show_icons=true&bg_color=0A0E17&border_color=FF6B35&title_color=FF6B35&icon_color=00B4D8&text_color=C9D1D9" alt="GitHub Stats" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goutham-Vinjamuri&layout=compact&bg_color=0A0E17&border_color=00B4D8&title_color=00B4D8&text_color=C9D1D9" alt="Top Languages" />
 
-  <br/><br/>
+<br/><br/>
 
-  <!-- GitHub Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=Goutham-Vinjamuri&background=0B1120&border=F59E0B&stroke=38BDF8&ring=F59E0B&fire=F59E0B&currStreakNum=38BDF8&sideNums=F59E0B&currStreakLabel=F59E0B&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Goutham-Vinjamuri&background=0A0E17&border=FF6B35&stroke=00B4D8&ring=FF6B35&fire=FF6B35&currStreakNum=00B4D8&sideNums=FF6B35&currStreakLabel=FF6B35&sideLabels=C9D1D9&dates=94A3B8" alt="GitHub Streak" />
 
-  <br/><br/>
+<br/><br/>
 
-  <!-- GitHub Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Goutham-Vinjamuri&bg_color=0B1120&color=38BDF8&line=F59E0B&point=38BDF8&area=true&hide_border=false&border_color=F59E0B" width="95%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Goutham-Vinjamuri&bg_color=0A0E17&color=00B4D8&line=FF6B35&point=00B4D8&area=true&hide_border=false&border_color=FF6B35" width="95%" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-### `0x05 // CONTRIBUTION_SNAKE`
+## `0x05 // CURRENTLY_IN_THE_PIPELINE`
+
+```text
+[ RTOS basics (FreeRTOS)        ] ████████░░░░░░░░░░  working build
+[ Embedded Linux / Yocto        ] ██████░░░░░░░░░░░░  in progress
+[ CAN Bus & Automotive Protocols] ████░░░░░░░░░░░░░░  queued
+```
+
+---
+
+## `0x06 // CONTRIBUTION_SNAKE`
 
 <div align="center">
   <picture>
@@ -190,5 +198,18 @@ int main(void) {
   </picture>
 </div>
 
-<!-- Copper & Silicon PCB Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,100:38BDF8&height=95&section=footer" width="100%" />
+---
+
+<div align="center">
+
+### `0x07 // ESTABLISH_CONNECTION`
+
+<a href="https://www.linkedin.com/in/goutham-vinjamuri-902787326/" target="_blank">
+  <img src="https://img.shields.io/badge/-Let's_Connect-0A0E17?style=for-the-badge&logo=linkedin&logoColor=00B4D8&labelColor=0A0E17" alt="Connect" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:FF6B35,100:0A0E17&height=95&section=footer" width="100%" />
+
+</div>
