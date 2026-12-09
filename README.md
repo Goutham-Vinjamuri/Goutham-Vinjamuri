@@ -1,154 +1,156 @@
+<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-  <!-- Cyberpunk Neon Typing Header -->
-  <a href="https://github.com/Goutham-Vinjamuri">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=125&lines=Hi%2C+I'm+Vinjamuri+Goutham+%E2%9A%A1;Embedded+Systems+%26+Firmware+Developer;3rd+Year+B.Tech+%7C+Control+Systems+%26+Robotics" alt="Typing SVG" />
-  </a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=140&section=header&text=Vinjamuri%20Goutham&fontSize=42&fontColor=00FF41&fontAlignY=38&desc=Embedded%20Systems%20%7C%20Firmware%20%7C%20Robotics&descSize=16&descColor=00FF41&descAlignY=58" alt="header" width="100%"/>
 
-  <!-- Neon Cyber Divider -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,3&height=3&section=header" width="100%" />
+<a href="https://github.com/Goutham-Vinjamuri">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&width=750&height=50&lines=Embedded+Systems+Engineer+in+the+Making;Firmware+Developer+%7C+Embedded+C%2FC%2B%2B;Arduino+%26+ESP32+Builder;Control+Systems+with+MATLAB%2FSimulink;Open+to+Embedded+Systems+Internships" alt="Typing SVG" />
+</a>
 
-  <br/>
+<br/>
 
-  <!-- Socials, Availability & Profile Views -->
-  <p>
-    <a href="https://www.linkedin.com/in/goutham-vinjamuri-902787326/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/Goutham-Vinjamuri">
-      <img src="https://img.shields.io/badge/Status-Open_to_Embedded_Internships-FF007F?style=for-the-badge&logo=target&logoColor=FFFFFF" alt="Open to Embedded Internships" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=Goutham-Vinjamuri&label=Profile%20Views&color=00F0FF&style=for-the-badge" alt="Profile Views" />
-  </p>
+<code>──┤├────[ R ]────┤├────[ C ]────┤├────[ R ]────┤├──</code>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Goutham-Vinjamuri&color=00FF41&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0D1117" alt="Profile Views"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20EMBEDDED%20INTERNSHIPS-00FF41?style=for-the-badge&labelColor=0D1117" alt="Availability"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/goutham-vinjamuri-902787326/">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn"/>
+</a>
+<a href="mailto:gouthamvinjamuri07@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Gmail"/>
+</a>
+<a href="https://github.com/Goutham-Vinjamuri">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub"/>
+</a>
 
 </div>
 
----
+<br/>
 
-### `⚡ ./sys_info --engineer`
+<!-- ===================== ABOUT ===================== -->
+## `> whoami`
 
-```c
-#include <stdio.h>
-#include <stdbool.h>
-
-typedef struct {
-    const char *name;
-    const char *degree;
-    int year_of_study;
-    const char *focus;
-    bool seeking_internship;
-} EmbeddedEngineer;
-
-int main(void) {
-    EmbeddedEngineer goutham = {
-        .name = "Vinjamuri Goutham",
-        .degree = "B.Tech in Electronics & Communication Engineering",
-        .year_of_study = 3,
-        .focus = "Bare-Metal Firmware, PID Control Systems & Robotics",
-        .seeking_internship = true
-    };
-    return 0;
-}
+```text
+name        : Vinjamuri Goutham
+role        : B.Tech student (3rd year) | Embedded Systems
+university  : YOUR_UNIVERSITY
+building    : BalanceX, a two-wheel self-balancing robot
+learning    : YOUR_CURRENT_LEARNING_TOPIC
+seeking     : Embedded Systems internships
+reach me at : gouthamvinjamuri07@gmail.com
 ```
 
-- 🔭 **Currently Building:** **BalanceX** — a two-wheel PID-stabilized self-balancing hospital assistance robot.
-- 🌱 **Exploring:** Low-level microcontroller interfacing, real-time sensor fusion, and embedded Linux workflows.
-- 🎯 **Target Role:** **Embedded Systems & Firmware Engineering Internships** involving hardware bring-up, drivers, and control algorithms.
+I like building things that **sense, compute, and move**. That means writing firmware close to the hardware, wiring up sensors and actuators, and tuning control loops until the system behaves on a real bench, not just in simulation.
 
----
+<!-- ===================== TECH STACK ===================== -->
+## `> cat tech_stack.txt`
 
-### `⚡ ./hardware_and_tech_stack`
+**Embedded Software**
 
-#### **Embedded Software & Languages**
-<p>
-  <img src="https://img.shields.io/badge/Embedded_C-0D1117?style=for-the-badge&logo=c&logoColor=00F0FF" alt="Embedded C" />
-  <img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=FF007F" alt="C++" />
-  <img src="https://img.shields.io/badge/Arduino_C++-0D1117?style=for-the-badge&logo=arduino&logoColor=00F0FF" alt="Arduino" />
-</p>
+<img src="https://img.shields.io/badge/Embedded_C-0D1117?style=for-the-badge&logo=c&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/Arduino_Programming-0D1117?style=for-the-badge&logo=arduino&logoColor=00FF41"/>
 
-#### **Boards, Chips & Protocols**
-<p>
-  <img src="https://img.shields.io/badge/Arduino-0D1117?style=for-the-badge&logo=arduino&logoColor=00F0FF" alt="Arduino" />
-  <img src="https://img.shields.io/badge/ESP32-0D1117?style=for-the-badge&logo=espressif&logoColor=FF007F" alt="ESP32" />
-  <img src="https://img.shields.io/badge/UART_Serial-0D1117?style=for-the-badge&logo=raspberrypi&logoColor=00F0FF" alt="UART" />
-  <img src="https://img.shields.io/badge/I2C_%2F_IMU-0D1117?style=for-the-badge&logo=apachespark&logoColor=FF007F" alt="I2C" />
-</p>
+**Hardware & Protocols**
 
-#### **Simulation, OS & Dev Tools**
-<p>
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00F0FF" alt="Linux" />
-  <img src="https://img.shields.io/badge/MATLAB_%2F_Simulink-0D1117?style=for-the-badge&logo=mathworks&logoColor=FF007F" alt="MATLAB Simulink" />
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00F0FF" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=FF007F" alt="VS Code" />
-</p>
+<img src="https://img.shields.io/badge/UART-0D1117?style=for-the-badge&logo=serverfault&logoColor=00FF41"/>
+<!-- Add more as you learn them, e.g. I2C, SPI, CAN, RTOS, Verilog -->
 
----
+**Boards & Chips**
 
-### `⚡ ./featured_hardware_builds`
+<img src="https://img.shields.io/badge/Arduino-0D1117?style=for-the-badge&logo=arduino&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/ESP32-0D1117?style=for-the-badge&logo=espressif&logoColor=00FF41"/>
 
-Click any module below to expand system architecture, hardware components, and repository links:
+**EDA & Tools**
 
-<details open>
-  <summary><b>🤖 BalanceX — Two-Wheel Self-Balancing Hospital Robot</b></summary>
-  <br/>
-  <blockquote>
-    A closed-loop PID-controlled two-wheeled robotic platform engineered for stable autonomous navigation and contactless medicine transport.
-  </blockquote>
-  <ul>
-    <li><b>Control Architecture:</b> Real-time PID feedback loop maintaining vertical equilibrium during acceleration and payload changes.</li>
-    <li><b>Hardware Stack:</b> ESP32 Microcontroller, MPU6050 6-Axis IMU, Dual DC Gear Motors & Motor Driver, Ultrasonic Obstacle Sensor, OLED Display, Aluminium Chassis.</li>
-    <li><b>Firmware & Interfaces:</b> Embedded C++, I2C Sensor Fusion, High-Frequency PWM Motor Control, Wireless Telemetry.</li>
-    <li><b>Source Repository:</b> <a href="https://github.com/Goutham-Vinjamuri/BalanceX-Two-Wheel-Self-Balancing-robot">Goutham-Vinjamuri/BalanceX-Two-Wheel-Self-Balancing-robot</a></li>
-  </ul>
+<img src="https://img.shields.io/badge/MATLAB-0D1117?style=for-the-badge&logo=mathworks&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/Simulink-0D1117?style=for-the-badge&logo=mathworks&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00FF41"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41"/>
+
+<!-- ===================== PROJECTS ===================== -->
+## `> ls ./projects`
+
+<details>
+<summary><b>BalanceX: Two-Wheel Self-Balancing Robot</b> (click to expand)</summary>
+<br/>
+
+An IoT-enabled, self-balancing two-wheeled robot (inverted pendulum) that has to stay upright while carrying a liquid payload. Built as a 5-member team project.
+
+| Spec | Details |
+|------|---------|
+| **Controller** | ESP32 |
+| **Sensing** | MPU6050 IMU, motor encoders |
+| **Actuation** | Pro-Range OG555 high-torque DC motors, BTS7960B motor drivers |
+| **Power** | 3S LiPo battery |
+| **Control** | PID / cascade control with sensor fusion and anti-slosh design |
+| **Tools** | Embedded C/C++, Arduino framework, MATLAB/Simulink |
+
+<!-- Optional: add an architecture or block diagram image -->
+<!-- <img src="YOUR_ARCHITECTURE_IMAGE_URL" width="600"/> -->
+
+**Repo:** [BalanceX-Two-Wheel-Self-Balancing-robot](https://github.com/Goutham-Vinjamuri/BalanceX-Two-Wheel-Self-Balancing-robot)
+
 </details>
 
 <details>
-  <summary><b>🚨 Emergency Alert System for Women</b></summary>
-  <br/>
-  <blockquote>
-    A rapid-response wearable safety prototype built to dispatch instant SOS alerts and live location coordinates during critical situations.
-  </blockquote>
-  <ul>
-    <li><b>System Architecture:</b> Hardware-interrupt-driven panic trigger coupled with serial wireless modules for zero-delay alert transmission.</li>
-    <li><b>Hardware Stack:</b> Arduino Microcontroller, GSM & GPS Modules, Tactile Panic Trigger, Audio/Visual Status Indicators.</li>
-    <li><b>Firmware & Interfaces:</b> Embedded C/C++, UART Serial AT-Command Protocol, External Hardware Interrupts (ISRs).</li>
-    <li><b>Source Repository:</b> <a href="https://github.com/Goutham-Vinjamuri/Alert-System-For-Women">Goutham-Vinjamuri/Alert-System-For-Women</a></li>
-  </ul>
+<summary><b>Alert System for Women</b> (click to expand)</summary>
+<br/>
+
+An Arduino-based women's safety alert system that combines location tracking and wireless alerting with local feedback.
+
+| Spec | Details |
+|------|---------|
+| **Controller** | Arduino |
+| **Modules** | GPS, GSM |
+| **Feedback** | LCD display, buzzer |
+| **Concepts** | Embedded C, UART serial communication |
+
+<!-- Optional: add a circuit diagram or demo image -->
+<!-- <img src="YOUR_CIRCUIT_IMAGE_URL" width="600"/> -->
+
+**Repo:** [Alert-System-For-Women](https://github.com/Goutham-Vinjamuri/Alert-System-For-Women)
+
 </details>
 
----
-
-### `⚡ ./telemetry_and_metrics`
+<!-- ===================== STATS ===================== -->
+## `> git log --stats`
 
 <div align="center">
 
-  <!-- GitHub Stats & Top Languages (Cyberpunk Neon Theme) -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Goutham-Vinjamuri&show_icons=true&bg_color=0D1117&border_color=00F0FF&title_color=FF007F&icon_color=00F0FF&text_color=E6EDF3" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goutham-Vinjamuri&layout=compact&bg_color=0D1117&border_color=FF007F&title_color=00F0FF&text_color=E6EDF3" alt="Top Languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Goutham-Vinjamuri&show_icons=true&hide_border=false&bg_color=0D1117&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=00FF41&ring_color=00FF41&count_private=true" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goutham-Vinjamuri&layout=compact&hide_border=false&bg_color=0D1117&title_color=00FF41&text_color=00FF41&border_color=00FF41" alt="Top Languages"/>
 
-  <br/><br/>
+<br/><br/>
 
-  <!-- GitHub Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=Goutham-Vinjamuri&background=0D1117&border=00F0FF&stroke=FF007F&ring=FF007F&fire=00F0FF&currStreakNum=00F0FF&sideNums=FF007F&currStreakLabel=FF007F&sideLabels=E6EDF3&dates=8B949E" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Goutham-Vinjamuri&background=0D1117&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=00FF41&stroke=00FF41&border=00FF41" alt="GitHub Streak"/>
 
-  <br/><br/>
+<br/><br/>
 
-  <!-- GitHub Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Goutham-Vinjamuri&bg_color=0D1117&color=00F0FF&line=FF007F&point=00F0FF&area=true&hide_border=false&border_color=00F0FF" width="95%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Goutham-Vinjamuri&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true" alt="Contribution Graph" width="95%"/>
 
 </div>
 
----
-
-### `⚡ ./contribution_snake`
-
+<!-- ===================== SNAKE ===================== -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
+
+<img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/github-snake-matrix.svg" alt="Contribution Snake" width="95%"/>
+
 </div>
 
-<!-- Cyberpunk Neon Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF007F,100:00F0FF&height=95&section=footer" width="100%" />
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
+
+<br/>
+
+**Open to embedded systems internships. Let's build something that blinks, balances, or both.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
