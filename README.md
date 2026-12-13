@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="Vinjamuri Goutham, Embedded Systems" width="100%"/>
+<img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/banner.svg" alt="Vinjamuri Goutham, Embedded Systems" width="100%"/>
 
 <a href="https://github.com/Goutham-Vinjamuri">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=820&height=48&lines=Embedded+Systems+Engineer+in+the+Making;Embedded+C%2FC%2B%2B+%7C+Arduino+%7C+ESP32;UART+%7C+Linux+%7C+MATLAB%2FSimulink;Building+BalanceX%3A+a+self-balancing+robot;Open+to+Embedded+Systems+Internships" alt="Typing SVG"/>
@@ -34,7 +34,7 @@
 <a href="mailto:gouthamvinjamuri07@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0E1A?style=for-the-badge&logo=gmail&logoColor=FFB300" alt="Gmail"/></a>
 <a href="https://github.com/Goutham-Vinjamuri"><img src="https://img.shields.io/badge/GitHub-0A0E1A?style=for-the-badge&logo=github&logoColor=E6EDF3" alt="GitHub"/></a>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/divider.svg" width="100%" alt=""/>
 
 </div>
 
@@ -63,7 +63,7 @@ I build things that **sense, compute, and move**. I write firmware close to the 
 
 <br/>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/divider.svg" width="100%" alt=""/></div>
 
 <a id="skills"></a>
 <h2 align="center">Skill matrix</h2>
@@ -139,7 +139,7 @@ I build things that **sense, compute, and move**. I write firmware close to the 
 
 <br/>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/divider.svg" width="100%" alt=""/></div>
 
 <a id="projects"></a>
 <h2 align="center">Featured projects</h2>
@@ -234,7 +234,7 @@ flowchart LR
 
 <br/>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/divider.svg" width="100%" alt=""/></div>
 
 <a id="experience"></a>
 <h2 align="center">Experience and certifications</h2>
@@ -263,7 +263,7 @@ flowchart LR
 
 <br/>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/divider.svg" width="100%" alt=""/></div>
 
 <a id="stats"></a>
 <h2 align="center">GitHub telemetry</h2>
@@ -279,11 +279,11 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Goutham-Vinjamuri&bg_color=0A0E1A&color=00E5FF&line=00E5FF&point=FFB300&area=true&area_color=00E5FF&hide_border=true&title_color=00E5FF" alt="Contribution graph" width="96%"/>
+<img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/activity-graph.svg" alt="Contribution graph" width="96%"/>
 
 <br/><br/>
 
-<!-- Contribution snake: appears after the GitHub Action in .github/workflows/snake.yml has run once -->
+<!-- Activity graph and snake: both appear after the GitHub Action in .github/workflows/snake.yml has run once -->
 <img src="https://raw.githubusercontent.com/Goutham-Vinjamuri/Goutham-Vinjamuri/output/github-snake-embedded.svg" alt="Contribution snake" width="96%"/>
 
 </div>
