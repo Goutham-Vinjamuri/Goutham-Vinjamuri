@@ -52,7 +52,6 @@
 [  0.060 ] interface  : UART
 [  0.072 ] control    : MATLAB / Simulink, PID, sensor fusion
 [  0.084 ] building   : BalanceX, a two-wheel self-balancing robot
-[  0.096 ] learning   : YOUR_CURRENT_LEARNING_TOPIC
 [  0.108 ] status     : OPEN TO EMBEDDED SYSTEMS INTERNSHIPS
 [  0.120 ] contact    : gouthamvinjamuri07@gmail.com
 
