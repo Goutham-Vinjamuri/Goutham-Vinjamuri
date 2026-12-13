@@ -46,7 +46,7 @@
 
 [  0.000 ] boot       : Vinjamuri Goutham (Goutham-Vinjamuri)
 [  0.012 ] program    : B.Tech, Electronics & Communication Engineering, 3rd year
-[  0.024 ] institute  : YOUR_UNIVERSITY
+[  0.024 ] institute  : Vellore institute of technology - Andhra Pradesh
 [  0.036 ] firmware   : Embedded C / C++, Arduino programming
 [  0.048 ] boards     : Arduino, ESP32
 [  0.060 ] interface  : UART
