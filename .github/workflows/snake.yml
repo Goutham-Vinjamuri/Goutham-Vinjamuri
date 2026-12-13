@@ -24,6 +24,7 @@ jobs:
             dist/github-snake-embedded.svg?color_snake=#FFB300&color_dots=#111B2E,#0B3A4A,#0F6A82,#09A8C7,#00E5FF
 
       - name: Generate activity graph SVG
+        continue-on-error: true   # a graph failure must not block the snake or banner
         uses: maurodesouza/github-readme-activity-graph-action@v1
         with:
           username: ${{ github.repository_owner }}
@@ -31,7 +32,16 @@ jobs:
           output_path: dist/activity-graph.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publish both files to the output branch
+      - name: Copy banner and dividers next to the snake
+        run: |
+          mkdir -p dist
+          if [ -d assets ]; then
+            cp assets/*.svg dist/
+          else
+            echo "::warning::assets folder not found at the repo root, so banner.svg and divider.svg were not published"
+          fi
+
+      - name: Publish everything to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
