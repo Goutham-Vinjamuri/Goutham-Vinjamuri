@@ -1,27 +1,37 @@
-name: Generate Snake Animation
+name: Generate profile animations
 
 on:
   schedule:
-    - cron: "0 0 * * *"      # runs daily
-  workflow_dispatch:          # lets you run it manually
+    - cron: "0 */12 * * *"   # every 12 hours
+  workflow_dispatch:         # lets you run it manually from the Actions tab
   push:
     branches: [main]
 
 jobs:
   generate:
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
-      - name: Generate snake SVG (Matrix Green)
+      - uses: actions/checkout@v4
+
+      - name: Generate snake SVG (cyan and amber theme)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-matrix.svg?color_snake=#00ff41&color_dots=#161b22,#003b00,#006d1a,#00b32c,#00ff41
+            dist/github-snake-embedded.svg?color_snake=#FFB300&color_dots=#111B2E,#0B3A4A,#0F6A82,#09A8C7,#00E5FF
 
-      - name: Push to the output branch
+      - name: Generate activity graph SVG
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: bg_color=0A0E1A&color=00E5FF&line=00E5FF&point=FFB300&area=true&area_color=00E5FF&hide_border=true&title_color=00E5FF
+          output_path: dist/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish both files to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
